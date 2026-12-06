@@ -3,6 +3,7 @@ layout: archive_latent
 permalink: /about_latent/
 title: "About me beyond academia"
 author_profile: true
+author_avatar: "heojunoh2.JPG"
 ---
 
 Hi, I'm Junoh Heo and glad you found this page! This is the easter egg of my website, about me beyond academia. If you stumbled upon this, please feel free to reach out. I am always happy if we can talk about things outside of research or academic work!
